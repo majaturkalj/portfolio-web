@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep style.css and script.js in the same folder. Upload these three files to any static web host to publish. The Markdown file contains rewritten experience descriptions for LinkedIn. Review public email and external links before publishing. No dependencies or build step required.
